@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+resources/authentication/APIKeys.json
+resources/authentication/esmeesServiceAccountKey.json
+resources/errors.log
